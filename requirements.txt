@@ -1,0 +1,19 @@
+# WTHPD? — CPU-friendly dependencies (Python 3.9 – 3.13)
+# Tip (Linux, smaller CPU-only PyTorch):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+streamlit>=1.50,<2.0
+ultralytics>=8.3.0,<9.0
+lap>=0.5.12                 # ByteTrack assignment (pre-installed so Ultralytics never auto-installs at runtime)
+opencv-python>=4.9,<6.0
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+scipy>=1.11,<2.0
+scikit-learn>=1.4,<2.0
+plotly>=5.20,<8.0
+imageio>=2.34,<3.0
+imageio-ffmpeg>=0.5.1,<1.0  # bundled ffmpeg → H.264 (libx264, yuv420p) browser-playable video
+Pillow>=10.0
+requests>=2.31,<3.0
+python-dotenv>=1.0,<2.0
+chromadb>=0.5.0,<2.0        # optional at runtime: if wheels are missing the SQLite + scikit-learn hybrid store takes over
